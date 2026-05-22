@@ -1,4 +1,4 @@
-package com.yourcollege.voting.model;
+package model;
 import java.util.List;
 
 public class ElectionContainer {

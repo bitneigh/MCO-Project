@@ -1,4 +1,4 @@
-package com.SRS.VOTING_SYSTEM.model;
+package model;
 
 public class CandidateEntry {
     private String name;

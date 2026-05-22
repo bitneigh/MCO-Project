@@ -1,4 +1,4 @@
-package com.SRS.VOTING_SYSTEM.model;
+package model;
 import java.util.List;
 
 public class PositionGroup {
